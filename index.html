@@ -4,6 +4,9 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Zoe Chen</title>
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" href="/assets/logo.png" />
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Geist+Mono:ital,wght@0,100..900;1,100..900&family=IBM+Plex+Mono:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Inconsolata:wght@200..900&family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Jaldi:wght@400;700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Kosugi&family=Kosugi+Maru&family=Meera+Inimai&family=Nanum+Gothic+Coding:wght@400;700&family=Padauk:wght@400;700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Spline+Sans+Mono:ital,wght@0,300..700;1,300..700&family=Syne+Mono&family=Ubuntu+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
@@ -150,6 +153,8 @@
     padding: 0.25rem 0.5rem;
     margin-top: 0.7rem;
   }
+  .id-dot { display: block; width: 3px; height: 3px; border-radius: 50%; background: var(--accent-soft); margin: 0.35rem auto 0; opacity: 0.7; }
+  .id-chip-2 { margin-top: 0.35rem; }
   .socials { display: flex; flex-direction: column; gap: 0.4rem; margin-top: 0.9rem; width: 100%; text-align: left; }
   .socials a { display: flex; align-items: center; gap: 0.5rem; color: var(--ink); transition: color 0.15s ease; }
   .socials a .ic { color: var(--muted); }
@@ -238,6 +243,8 @@
       <div class="id-name" data-scramble>Zoe Chen</div>
       <p class="id-line">hey! welcome to my page.<br />zoec@uchicago.edu</p>
       <span class="id-chip" data-scramble>[cs + computational &amp; applied math @ uchicago '30]</span>
+      <span class="id-dot" aria-hidden="true"></span>
+      <span class="id-chip id-chip-2" data-scramble>[ SAND lab @ uchicago ]</span>
       <nav class="socials">
         <a href="https://github.com/zoesuhnny" target="_blank" rel="noopener"><svg class="ic"><use href="#ic-link"/></svg><span data-scramble>github</span></a>
         <a href="https://www.linkedin.com/in/zoe-chen-49776b309/" target="_blank" rel="noopener"><svg class="ic"><use href="#ic-link"/></svg><span data-scramble>linkedin</span></a>
@@ -296,7 +303,7 @@
         <div class="row"><svg class="ic ic-bullet"><use href="#ic-bullet"/></svg><span><strong data-scramble>i love:</strong> traveling, pilates, nyt crosswords, and beach bonfires</span></div>
         <div class="row"><svg class="ic ic-bullet"><use href="#ic-bullet"/></svg><span><strong data-scramble>my game recs:</strong> balatro, stardew valley, stray, reigns (the inspo for this page!), and any indie game.</span></div>
         <div class="row"><svg class="ic ic-bullet"><use href="#ic-bullet"/></svg><span><strong data-scramble>skills:</strong> pytorch, tf, pandas, matplotlib, numpy, seaborn, css, html, sql</span></div>
-        <div class="row"><svg class="ic ic-bullet"><use href="#ic-bullet"/></svg><span><strong data-scramble>currently learning:</strong> how to implement RAGs, NLPs, and GANs</span></div>
+        <div class="row"><svg class="ic ic-bullet"><use href="#ic-bullet"/></svg><span><strong data-scramble>currently learning:</strong> systems-level cs & implementing DL algos.</span></div>
       </div>
     </div>
   </div>
