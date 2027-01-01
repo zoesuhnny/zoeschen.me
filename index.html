@@ -18,15 +18,23 @@
   button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
   button span { text-underline-offset: 3px; }
   button span { text-decoration: underline; }
-  .panel { width: 0; min-width: 100%; padding-top: 10px; }
+  .panel { width: 0; min-width: 100%; padding-top: 24px; padding-bottom: 6px; }
   .panel { display: none; }
   .panel.open { display: block; }
-  .socials { display: flex; flex-wrap: wrap; column-gap: 11px; margin-top: 1.35em; }
-  .panel div + div { margin-top: 6px; }
-  #works div + div, #previously div + div { margin-top: 18px; }
+  .socials { display: flex; flex-wrap: wrap; column-gap: 11px; margin-top: 24px; }
+  .panel div + div { margin-top: 10px; }
+  .panel div { position: relative; padding-left: 14px; }
+  .panel div::before { content: "\2022"; position: absolute; left: 0; }
+  .panel div { color: #a3a3a3; }
+  .panel .k, .panel div::before { color: #f2f2f2; }
+  body.side main { width: 580px; }
+  body.side nav { display: grid; grid-template-columns: 100px 1fr; grid-template-rows: repeat(3, max-content) 1fr; justify-items: start; align-content: start; column-gap: 32px; row-gap: 6px; margin-top: 24px; }
+  body.side nav button { grid-column: 1; }
+  body.side .panel { grid-column: 2; grid-row: 1 / span 4; justify-self: stretch; padding-top: 0; min-height: 100px; }
+  @media (max-width: 640px) { body.side nav { display: flex; } body.side .panel { padding-top: 24px; min-height: 0; } }
 </style>
 </head>
-<body>
+<body class="side">
 <div class="page">
 <main>
   <h1>Zoe Chen</h1>
@@ -37,24 +45,24 @@
     <button aria-expanded="false" aria-controls="previously"><span>previously</span></button>
 
     <div class="panel" id="currently">
-      <div>researching: @ uchicago's SAND Lab</div>
-      <div>learning: systems-level cs &amp; implementing DL algos.</div>
-      <div>based in: corona del mar, CA</div>
-      <div>two dogs: yasu (yorkie) and bruiser (shih-tzu)</div>
-      <div>i love: traveling, pilates, nyt sudoku, and beach bonfires</div>
-      <div>my game recs: balatro, stardew valley, stray, tunic, reigns, and any indie game</div>
-      <div>skills: pytorch, tf, pandas, matplotlib, numpy, css, c++, sql, html, yada yada</div>
+      <div><span class="k">researching:</span> @ uchicago's SAND lab (adversarial ML and security)</div>
+      <div><span class="k">learning:</span> systems-level cs &amp; deep learning algos</div>
+      <div><span class="k">based in:</span> corona del mar, ca</div>
+      <div><span class="k">two dogs:</span> yasu (yorkie) and bruiser (shih-tzu)</div>
+      <div><span class="k">i love:</span> traveling, pilates, nyt sudoku, and beach bonfires</div>
+      <div><span class="k">my game recs:</span> balatro, stardew valley, stray, tunic, reigns, and any indie game</div>
+      <div><span class="k">skills:</span> pytorch, tf, pandas, matplotlib, numpy, css, c++, sql, html, yada yada</div>
     </div>
     <div class="panel" id="works">
-      <div><a href="https://github.com/zoesuhnny/yt_clickable_project">yt_clickable</a>: siamese resnet18 that decides which of two YouTube videos gets more views.</div>
-      <div><a href="https://pieta-ai.vercel.app">pieta AI</a>: full-stack web app that classifies sentiments of poems; fine-tuned a BERT encoder on 6k+ texts for a 4-class task (no impact/pos/neg/mixed) with Hugging Face's Trainer API, then built the evaluation pipeline and custom metrics. reached ~88.6% accuracy and a 0.83 F1-score. also fine-tuned a second model via QLoRA.</div>
-      <div><a href="https://github.com/zoesuhnny/FraudDetectionModel">fraud detector</a> on an imbalanced dataset: built a 3-layer neural network in PyTorch to detect fraud across ~284,800 transactions, only 0.17% of them fraudulent. engineered custom features with Pandas/NumPy, trained with BCEWithLogitsLoss + Adam, and evaluated with precision-recall curves rather than accuracy, achieving 80% precision and 75% recall on the fraud class.</div>
-      <div><a href="https://github.com/zoesuhnny/netflix-churn-prediction">netflix activity data analysis</a>: cleaned a multi-csv dataset with missing values, misaligned indices, and duplicate entries using Pandas, then engineered features for a binary classification model predicting user churn.</div>
+      <div><span class="k"><a href="https://github.com/zoesuhnny/yt_clickable_project">yt_clickable</a>:</span> siamese resnet18 that predicts which of two youtube videos gets more views.</div>
+      <div><span class="k"><a href="https://pieta-ai.vercel.app">pieta AI</a>:</span> full-stack web app that classifies sentiments of literary texts; fine-tuned a BERT encoder on 6k+ texts for a 4-class task (no impact/pos/neg/mixed) with hugging face's trainer API, then built the evaluation pipeline and custom metrics. reached ~88.6% accuracy and a 0.83 F1-score. also fine-tuned a second model via QLoRA.</div>
+      <div><span class="k"><a href="https://github.com/zoesuhnny/FraudDetectionModel">fraud detector on an imbalanced dataset:</a></span> 3-layer neural network in pytorch to detect fraud across ~284,800 transactions, only 0.17% of them fraudulent; engineered custom features with pandas/numpy, trained with bcewithlogitsloss + adam; achieved 80% precision and 75% recall on the fraud class.</div>
+      <div><span class="k"><a href="https://github.com/zoesuhnny/netflix-churn-prediction">netflix activity data analysis</a>:</span> cleaned a multi-csv dataset with missing values, misaligned indices, and duplicate entries using pandas; engineered features for a binary classification model predicting user churn.</div>
     </div>
     <div class="panel" id="previously">
-      <div>awards: u.s. academic decathlon individual competition two-time national champion; john locke global essay finalist (econ category); national latin exam golds &amp; silvers</div>
-      <div>internships: climate change research @ both nasa's gsfc and the smithsonian institution NESST summer internships</div>
-      <div>hs highlights: salutatorian, cum laude society junior inductee, admission ambassador, model un club prez</div>
+      <div><span class="k">awards:</span> united states academic decathlon individual competition two-time national champion; john locke global essay finalist (econ category); national latin exam gold &amp; silvers</div>
+      <div><span class="k">internships:</span> climate change research @ both NASA's GSFC and the smithsonian institution NESST summer internships</div>
+      <div><span class="k">hs highlights:</span> salutatorian, cum laude society junior inductee, model un club prez, admission ambassador</div>
     </div>
   </nav>
   <div class="socials">
